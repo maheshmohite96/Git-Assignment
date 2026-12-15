@@ -1,9 +1,15 @@
 Product ID: 101 
 Product Name: Laptop 
 Price: 65000 
+Price: 52000 
+Price: 60000 
 Product ID: 102 
 Product Name: Mobile 
 Price: 20000
 Product ID: 103 
 Product Name: watch 
 Price: 2000
+
+Product ID: 104 
+Product Name: Tablet 
+Price: 15000
