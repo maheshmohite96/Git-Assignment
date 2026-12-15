@@ -1,0 +1,1 @@
+Project scenario. You are working on a simple online shopping application. Your task is to manage product details, shopping cart and order information using Git.
